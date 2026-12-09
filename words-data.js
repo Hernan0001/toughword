@@ -1,7 +1,7 @@
 // It's a Tough Word — daily word data (365 words, 52 Friday bonus sets). Generated from words.json.
 window.TOUGH_WORD_DATA = {
   "title": "It's a Tough Word",
-  "epoch": "2026-12-14",
+  "epoch": "2026-12-09",
   "bonusWeekday": 5,
   "scoring": {
     "start": 100,

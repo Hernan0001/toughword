@@ -1,6 +1,6 @@
 /* It's a Tough Word — production site (toughword.com).
    Static, no server: the day's word is chosen from the visitor's local date.
-   Before the launch day (Monday, December 14, 2026) a countdown teaser is shown instead of a puzzle. */
+   Before the launch day (Wednesday, December 9, 2026) a countdown teaser is shown instead of a puzzle. */
 (function () {
   'use strict';
   var DATA = window.TOUGH_WORD_DATA;
